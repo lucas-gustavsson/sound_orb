@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+live_doa_frame.json
+.live_doa_frame.json.tmp
+.venv/
+node_modules/
+dist/
+*.log
+tools/reSpeaker_XVF3800_USB_4MIC_ARRAY/
+captures/
+*.npz
