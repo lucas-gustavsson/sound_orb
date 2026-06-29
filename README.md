@@ -64,19 +64,6 @@ For live microphone input:
 - A Seeed Studio reSpeaker XVF3800 4-Mic Array
 - Python packages from `requirements.txt`
 
-On Fedora, install the system packages with:
-
-```bash
-sudo dnf install nodejs npm python3 python3-pip python3-virtualenv portaudio portaudio-devel alsa-utils usbutils git
-```
-
-On Ubuntu/Debian, the equivalent is usually:
-
-```bash
-sudo apt update
-sudo apt install nodejs npm python3 python3-pip python3-venv portaudio19-dev alsa-utils usbutils git
-```
-
 ## Clone And Install
 
 On the new computer, open a terminal and clone the project:
